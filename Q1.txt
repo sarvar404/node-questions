@@ -1,0 +1,25 @@
+**1. What is Node.js Event Loop and how it handles async tasks?**  
+**2. Explain Clustering in Node.js and its benefits.**  
+**3. Difference between Child Processes and Worker Threads in Node.js?**  
+**4. How to design Microservices Architecture using Node.js?**  
+**5. How to create and optimize GraphQL API in Node.js?**  
+**6. Performance optimization strategies for Node.js API?**  
+**7. How to handle Memory Leaks and optimize memory usage in Node.js?**  
+**8. How to implement API Request Validation and Testing in Node.js?**  
+**9. How to scale Node.js app using multiple processes or clusters?**  
+**10. Which 3rd-party libraries you use for Auth, Logging, GraphQL?**  
+**11. How does Multi-threading work in Node.js and when to use Worker Threads?**  
+**12. What is Node.js Runtime and role of V8 Engine?**  
+**13. Why use Express.js and its key features?**  
+**14. What are Node.js capabilities and when to choose it?**  
+**15. Market use of Node.js and which companies adopted it?**  
+**16. How to handle high-traffic systems like Netflix using Node.js?**  
+**17. How to manage multiple APIs in large-scale apps with good performance?**  
+**18. Give example of processing received JSON data in Node.js.**  
+**19. How to implement Authentication using JWT?**  
+**20. Give example of Express.js Middleware using a package like Morgan/Helmet.**  
+**21. How to implement API Rate Limiting in Node.js?**  
+**22. Example of External API call using packages like Axios.**  
+**23. How to implement WebSocket in Node.js (e.g., Socket.io)?**  
+**24. Example of API Error Handling in large applications.**  
+**25. Code example of spawning Child Process and passing data in Node.js.**
